@@ -9,7 +9,7 @@ import { site } from "../data/site";
 
 <Base
   title="Hours, Location & Contact | Tanjore Indian Cuisine, Belleville ON"
-  description="Visit Tanjore Indian Cuisine at 151 Pinnacle St, Belleville, Ontario. Open Tuesday to Sunday, 12 PM to 7 PM. Call (613) 967-5967 or order online."
+  description="Takeout and delivery only (no dine-in) from 151 Pinnacle St, Belleville, Ontario. Open Tuesday to Sunday, 12 PM to 7 PM. Call (613) 967-5967 or order online."
 >
   <Header />
   <main id="main">
@@ -25,6 +25,10 @@ import { site } from "../data/site";
               <div>
                 <div class="contact-label">Address</div>
                 <div style="font-size: var(--fs-md);">{site.fullAddress}</div>
+              </div>
+              <div>
+                <div class="contact-label">Service</div>
+                <div style="font-size: var(--fs-md);">{site.service}. {site.serviceNote}</div>
               </div>
               <div>
                 <div class="contact-label">Hours</div>

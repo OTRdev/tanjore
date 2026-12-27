@@ -33,5 +33,8 @@ export const site = {
     display: "Tuesday to Sunday, 12 PM to 7 PM",
   },
   description:
-    "Family-run North Indian restaurant in Belleville, Ontario for over 20 years. Same chef, same recipes: butter chicken, biryanis, tandoori, fresh naan and lunch thalis. Dine in, takeout and online ordering.",
+    "Family-run North Indian restaurant in Belleville, Ontario for over 20 years. Same chef, same recipes: butter chicken, biryanis, tandoori, fresh naan and lunch thalis. Takeout and delivery only, with online ordering.",
+  // Confirmed by owner: takeout and delivery only, no dine-in.
+  service: "Takeout and delivery only",
+  serviceNote: "We do not offer dine-in.",
 } as const;
