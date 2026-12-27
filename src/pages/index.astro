@@ -49,7 +49,7 @@ const galleryImages = [
 
 <Base
   title="Tanjore Indian Cuisine | Authentic North Indian Restaurant in Belleville, ON"
-  description="Family-run North Indian restaurant in Belleville, ON for 20+ years. Same chef, same recipes: butter chicken, biryani, tandoori, naan. Dine in, takeout, online."
+  description="Family-run North Indian restaurant in Belleville, ON for 20+ years. Same chef, same recipes: butter chicken, biryani, tandoori, naan. Takeout and delivery."
 >
   <Header />
   <main id="main">
@@ -68,6 +68,7 @@ const galleryImages = [
       <div class="container quick-bar-inner">
         <HoursBadge />
         <span class="quick-item">{site.hours.display}</span>
+        <span class="quick-item">{site.service}. {site.serviceNote}</span>
         <span class="quick-item">{site.fullAddress}</span>
         <span class="quick-links">
           <a href={`tel:${site.phone}`}>Call {site.phoneDisplay}</a>
@@ -177,7 +178,7 @@ const galleryImages = [
       <div class="container">
         <div class="order-strip">
           <h2>Craving Tanjore?</h2>
-          <p>Order online for takeout, or call us on {site.phoneDisplay}.</p>
+          <p>Order online for takeout or delivery, or call us on {site.phoneDisplay}. {site.serviceNote}</p>
           <a href={site.orderUrl} target="_blank" rel="noopener noreferrer" class="btn" style="background:#fff; color: var(--color-deep);">
             Order Now
           </a>
@@ -188,12 +189,16 @@ const galleryImages = [
     <section class="section reveal" style="background: var(--color-surface-alt);">
       <div class="container grid-2">
         <div>
-          <span class="eyebrow">Visit Us</span>
+          <span class="eyebrow">Find Us</span>
           <h2>Find Tanjore</h2>
           <div class="contact-info-list">
             <div>
               <div class="contact-label">Address</div>
               <div>{site.fullAddress}</div>
+            </div>
+            <div>
+              <div class="contact-label">Service</div>
+              <div>{site.service}. {site.serviceNote}</div>
             </div>
             <div>
               <div class="contact-label">Hours</div>
